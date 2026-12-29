@@ -1,0 +1,1 @@
+"""Simulated rotor failure recovery."""
